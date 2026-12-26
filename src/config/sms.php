@@ -30,6 +30,10 @@ return [
         'sms_ir' => ['driver' => \SMSService\Drivers\SmsIrProvider::class,
             'parameters' => ['api-key', 'line-number', 'template-id']
         ],
+
+        'farazsms' => ['driver' => \SMSService\Drivers\FarazSmsProvider::class,
+            'parameters' => ['api-key', 'line-number', 'template-id']
+        ],
     ],
 ];
 
